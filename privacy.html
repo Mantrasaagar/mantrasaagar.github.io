@@ -6,13 +6,15 @@
 <title>Privacy policy · Mantra Saagar</title>
 <meta name="description" content="Mantra Saagar privacy policy: no account, settings stay on your device, ads from Google AdMob, optional donations through Google Play.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#140d08">
+<meta name="theme-color" content="#fbf4e8">
+<script>try{if(localStorage.getItem('ms-site-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');document.querySelector('meta[name=theme-color]').content='#140d08'}}catch(e){}</script>
 <link rel="stylesheet" href="site.css">
 </head>
 <body class="page">
 <nav class="top" aria-label="Site">
   <a class="brand" href="./"><img src="icon-192.png" alt="" width="28" height="28">Mantra Saagar</a>
   <div class="links"><a href="./">Home</a><a href="./#screens">Screenshots</a><a href="./#collections">Collections</a><a href="privacy.html">Privacy</a></div>
+  <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
 </nav>
 <main>
 <article class="doc">
@@ -80,5 +82,6 @@
   <p><a href="./">Mantra Saagar</a> · <a href="mailto:minefallheroes@gmail.com">Contact</a></p>
   <p>© 2026 Minefall Studio. All rights reserved.</p>
 </footer>
+<script>(function(){var h=document.documentElement,b=document.querySelector('.theme-toggle');if(!b)return;function sync(){var d=h.getAttribute('data-theme')==='dark',l=d?'Light mode':'Dark mode';b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',l);b.title=l;var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#140d08':'#fbf4e8'}sync();b.addEventListener('click',function(){var d=h.getAttribute('data-theme')!=='dark';if(d)h.setAttribute('data-theme','dark');else h.removeAttribute('data-theme');try{localStorage.setItem('ms-site-theme',d?'dark':'light')}catch(e){}sync()})})();</script>
 </body>
 </html>

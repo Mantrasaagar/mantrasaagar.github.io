@@ -1,0 +1,2 @@
+# Authorised sellers of ads in the Mantra Saagar app (AdMob). AdMob reads this from the root of the developer website on the Play listing.
+google.com, pub-7368579921307275, DIRECT, f08c47fec0942fa0
